@@ -5,15 +5,15 @@
 # NotchCat
 
 **Your AI agents, at the top of your screen.**<br>
-Every Claude Code, Codex, Cursor, Grok and Gemini session you run, in one small
+Every Claude Code, Codex, Gemini, Cursor and Grok session you run, in one small
 island: what each one is doing, your usage limits, and approvals with one click.
 
-[Website](https://yutodev.com/apps/notch-cat/) · [Download for macOS](https://github.com/yuto1201/Release-NotchCat/releases/latest)
+[Website](https://yutodev.com/apps/notch-cat/) · [Download for macOS and Windows](https://github.com/yuto1201/Release-NotchCat/releases/latest)
 
 </div>
 
 > [!NOTE]
-> NotchCat is in public beta (0.9). This repository holds its releases only;
+> NotchCat is in public beta (0.10). This repository holds its releases only;
 > the source code is not published.
 
 ## Download
@@ -21,19 +21,25 @@ island: what each one is doing, your usage limits, and approvals with one click.
 | | |
 |---|---|
 | **macOS** | [`NotchCat-macOS-<version>-universal.dmg`](https://github.com/yuto1201/Release-NotchCat/releases/latest): macOS 12 or later, Apple silicon and Intel. Signed with a Developer ID and notarized by Apple. |
-| **Windows** | Coming soon. |
+| **Windows** | [`NotchCat-Windows-<version>-setup.exe`](https://github.com/yuto1201/Release-NotchCat/releases/latest): 64-bit Windows 10 and 11. Installs for your user, with no admin rights. Not code-signed yet. |
 
-1. Download the DMG from the [latest release](https://github.com/yuto1201/Release-NotchCat/releases/latest).
-   `SHA256SUMS.txt` beside it lets you check the file:
-   `shasum -a 256 NotchCat-macOS-*.dmg`.
-2. Open it and drag **NotchCat** onto **Applications**.
-3. Open NotchCat from Applications. It lives at the top of the screen and in
-   the menu bar, never in the Dock.
-4. In its settings, **Agents** connects Claude Code, Codex, Cursor, Grok and
-   Gemini. Nothing on your computer is changed until you have seen the change
-   and said yes.
+`SHA256SUMS.txt` beside them lets you check the file:
+`shasum -a 256 NotchCat-macOS-*.dmg` on a Mac,
+`Get-FileHash .\NotchCat-Windows-*-setup.exe` on Windows.
 
-NotchCat checks for a newer version only if you switch that on.
+**On a Mac:** open the DMG, drag **NotchCat** onto **Applications**, and open
+it from there. It lives at the top of the screen and in the menu bar, never in
+the Dock.
+
+**On Windows:** run the installer. SmartScreen may say "Windows protected your
+PC" because the installer is not code-signed yet: choose **More info**, then
+**Run anyway**.
+
+Then, in NotchCat's settings, **Agents** connects Claude Code, Codex, Gemini,
+Cursor and Grok. Each tool's switch saves a dated backup of that tool's hook
+file and adds NotchCat's entries to it; turning it off takes them out again.
+
+NotchCat checks for a newer version once a day; Settings → About turns that off.
 
 ## What it does
 
@@ -44,6 +50,8 @@ NotchCat checks for a newer version only if you switch that on.
   approved without your click.
 - **Usage limits**: a ring round each AI's logo shows what is left of its
   limits, with a one-line notice when one is near or reached.
+- **The AI CLIs kept up to date**: once a day NotchCat runs each connected
+  CLI's own update command, and tells you when a version changes.
 - **Around a MacBook's notch**: nothing is drawn where the camera is.
 - **Stays out of the way**: hides in full-screen apps, folds on its own, uses
   almost no CPU while hidden.
@@ -51,9 +59,11 @@ NotchCat checks for a newer version only if you switch that on.
 ## Privacy
 
 No account, no telemetry, no analytics. Your sessions reach NotchCat on your
-own computer only, and are kept in memory. NotchCat goes online only for what
-you switch on yourself: the update check, and reading the usage limits of
-Claude, Codex or Cursor with their own sign-ins.
+own computer only, and are kept in memory. NotchCat goes online only for the
+update check, the usage limits of each connected tool (Claude's, Codex's and
+Cursor's with their own sign-ins; Grok's and Gemini's through their own
+programs) and the connected AI CLIs' own updates. Each is on by default and
+has a switch to turn it off.
 
 ## Licence
 
