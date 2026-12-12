@@ -68,8 +68,9 @@ Lucide is distributed under the ISC License:
 
 Lucide's licence file adds that some of its icons are derived from the Feather
 project, under the MIT License. Of the icons used here, its list names
-arrow-up-right, check, info and music, and — under the names Feather gave
-them — alert-octagon, alert-triangle, minus-circle and x-circle (Lucide's
+arrow-down, arrow-right, arrow-up, arrow-up-right, check, chevron-down,
+chevron-left, chevron-right, download, info, music, search, square and x, and —
+under the names Feather gave them — alert-octagon, alert-triangle, minus-circle and x-circle (Lucide's
 octagon-alert, triangle-alert, circle-minus and circle-x):
 
     The MIT License (MIT) (for the icons listed above)

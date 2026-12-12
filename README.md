@@ -5,15 +5,15 @@
 # NotchCat
 
 **Your AI agents, at the top of your screen.**<br>
-Every Claude Code, Codex, Gemini, Cursor and Grok session you run, in one small
-island: what each one is doing, your usage limits, and approvals with one click.
+Every Claude Code, Codex, Gemini, Grok Build (formerly Cursor) and Grok session
+you run, in one small island: what each one is doing, your usage limits, and approvals with one click.
 
 [Website](https://yutodev.com/apps/notch-cat/) · [Download for macOS and Windows](https://github.com/yuto1201/Release-NotchCat/releases/latest)
 
 </div>
 
 > [!NOTE]
-> NotchCat is in public beta (0.10). This repository holds its releases only;
+> NotchCat is in public beta (0.11). This repository holds its releases only;
 > the source code is not published.
 
 ## Download
@@ -36,7 +36,7 @@ PC" because the installer is not code-signed yet: choose **More info**, then
 **Run anyway**.
 
 Then, in NotchCat's settings, **Agents** connects Claude Code, Codex, Gemini,
-Cursor and Grok. Each tool's switch saves a dated backup of that tool's hook
+Grok Build (formerly Cursor) and Grok. Each tool's switch saves a dated backup of that tool's hook
 file and adds NotchCat's entries to it; turning it off takes them out again.
 
 NotchCat checks for a newer version once a day; Settings → About turns that off.
@@ -52,6 +52,8 @@ NotchCat checks for a newer version once a day; Settings → About turns that of
   limits, with a one-line notice when one is near or reached.
 - **The AI CLIs kept up to date**: once a day NotchCat runs each connected
   CLI's own update command, and tells you when a version changes.
+- **How your Mac is doing**: on macOS, a click on the cat in the menu bar shows
+  the disk, the memory, the CPU, the network and the external drives.
 - **Around a MacBook's notch**: nothing is drawn where the camera is.
 - **Stays out of the way**: hides in full-screen apps, folds on its own, uses
   almost no CPU while hidden.
@@ -61,7 +63,7 @@ NotchCat checks for a newer version once a day; Settings → About turns that of
 No account, no telemetry, no analytics. Your sessions reach NotchCat on your
 own computer only, and are kept in memory. NotchCat goes online only for the
 update check, the usage limits of each connected tool (Claude's, Codex's and
-Cursor's with their own sign-ins; Grok's and Gemini's through their own
+Grok Build's with their own sign-ins; Grok's and Gemini's through their own
 programs) and the connected AI CLIs' own updates. Each is on by default and
 has a switch to turn it off.
 
@@ -72,8 +74,8 @@ based on Nook and Coucou, whose code it keeps stays under the MIT licence; their
 notices and those of the other projects it uses are in [NOTICE](NOTICE).
 
 Claude, Claude Code and the Claude logo are trademarks of Anthropic, PBC; Codex
-and the OpenAI logo, of OpenAI; Cursor and its logo, of Anysphere, Inc.; Grok
-and its logo, of SpaceXSI; Gemini, Antigravity and the Antigravity logo, of
+and the OpenAI logo, of OpenAI; Cursor and its logo, of Anysphere, Inc.; Grok,
+Grok Build and the Grok logo, of SpaceXSI; Gemini, Antigravity and the Antigravity logo, of
 Google LLC. NotchCat uses them only to show which tool a session belongs to. It
 is an independent app, not affiliated with, endorsed or sponsored by any of
 these companies.
