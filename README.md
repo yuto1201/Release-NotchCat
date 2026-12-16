@@ -8,7 +8,7 @@
 Every Claude Code, Codex, Gemini, Grok Build (formerly Cursor) and Grok session
 you run, in one small island: what each one is doing, your usage limits, and approvals with one click.
 
-[Website](https://yutodev.com/apps/notch-cat/) · [Download for macOS and Windows](https://github.com/yuto1201/Release-NotchCat/releases/latest)
+[Website](https://notchcat.yutodev.com/) · [Download for macOS and Windows](https://github.com/yuto1201/Release-NotchCat/releases/latest)
 
 </div>
 
