@@ -13,8 +13,7 @@ you run, in one small island: what each one is doing, your usage limits, and app
 </div>
 
 > [!NOTE]
-> NotchCat is in public beta (0.11). This repository holds its releases only;
-> the source code is not published.
+> This repository holds NotchCat's releases only; the source code is not published.
 
 ## Download
 
